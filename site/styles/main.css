@@ -697,6 +697,16 @@ p {
 }
 
 /* Breadcrumbs and the appearance selector sit above the divider; legal links below it. */
+.footer-footnotes {
+    padding: 17px 0 11px;
+    border-bottom: 1px solid var(--separator);
+}
+
+.footer-footnotes a {
+    color: var(--text-secondary);
+    text-decoration: underline;
+}
+
 .footer-top {
     display: flex;
     flex-wrap: wrap;

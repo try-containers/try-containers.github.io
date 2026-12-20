@@ -45,32 +45,45 @@
              with Containers/Models/App/AppInfo.swift in the try-containers/Containers repo,
              which the app's What's New sheet shows. -->
         <section class="release">
+            <h2>Containers 0.2.2</h2>
+            <p class="release-date"><time datetime="2026-12-18">December 20, 2026</time></p>
+            <h3>Resolved Issues</h3>
+            <ul>
+                <li>Improves reliability when opening Containers for the first&nbsp;time</li>
+                <li>Fixes a typo in the New Container&nbsp;sheet</li>
+                <li>Updates a networking component with security&nbsp;fixes</li>
+            </ul>
+        </section>
+
+        <section class="release">
             <h2>Containers 0.2.1</h2>
-            <p class="release-date"><time datetime="2026-12-11">December 14, 2026</time></p>
-            <p>Containers 0.2.1 fixes an issue where the app could crash when the dashboard window opened on first&nbsp;launch.</p>
+            <p class="release-date"><time datetime="2026-12-14">December 14, 2026</time></p>
+            <p>This update fixes an issue where Containers could crash when the dashboard opened on first&nbsp;launch.</p>
         </section>
 
         <section class="release">
             <h2>Containers 0.2</h2>
             <p class="release-date"><time datetime="2026-12-11">December 11, 2026</time></p>
-            <h3>What's New</h3>
+            <h3>What’s New</h3>
             <ul>
-                <li>Containers, images, volumes and image builds run inside the app, with no separate server or helper&nbsp;processes.</li>
-                <li>A redesigned dashboard with Containers, Images, Volumes and Reports, and search with filter&nbsp;tokens.</li>
-                <li>Progress for pulls, builds, loads and container starts shows on each row, and failed work leaves a report you can&nbsp;open.</li>
-                <li>Redesigned sheets to pull, build or load images and to create containers and volumes, with image name suggestions from&nbsp;registries.</li>
-                <li>Redesigned detail windows, with each container's&nbsp;logs.</li>
-                <li>Containers reach each other and the Mac by hostname, with DNS domains you set in&nbsp;Settings.</li>
-                <li>Settings in General, Network and Container System panes, including where the container system keeps its&nbsp;data.</li>
-                <li>A help window with the documentation, available offline from Help&nbsp;▸ Containers&nbsp;Help.</li>
-                <li>The status bar shows CPU, memory, network and disk&nbsp;use.</li>
-                <li>A setup sheet on first start, a What's New sheet and a menu bar&nbsp;item.</li>
-                <li>New app icon and&nbsp;symbols.</li>
+                <li>Built-in container system runs containers, images, volumes and builds inside the app, with no separate server or helper&nbsp;processes</li>
+                <li>Redesigned dashboard brings together Containers, Images, Volumes and Reports, with search filter&nbsp;tokens</li>
+                <li>Progress on each row shows pulls, builds, loads and container starts as they&nbsp;happen</li>
+                <li>Reports let you open the details of any work that&nbsp;failed</li>
+                <li>Redesigned sheets make it easy to pull, build or load images, and to create containers and&nbsp;volumes</li>
+                <li>Image name suggestions from registries help you find the image you&nbsp;need</li>
+                <li>Redesigned detail windows show each container's&nbsp;logs</li>
+                <li>DNS domains you set in Settings let containers reach each other and your Mac by&nbsp;hostname</li>
+                <li>General, Network and Container System settings let you choose where the container system keeps its&nbsp;data</li>
+                <li>Containers Help gives you the documentation offline, from Help&nbsp;▸ Containers&nbsp;Help</li>
+                <li>Status bar shows CPU, memory, network and disk&nbsp;use</li>
+                <li>Setup sheet on first start, a What’s New sheet and a menu bar&nbsp;item</li>
+                <li>New app icon and&nbsp;symbols</li>
             </ul>
             <h3>Resolved Issues</h3>
             <ul>
-                <li>Fixes an issue where starting or stopping several containers at once showed the wrong&nbsp;state.</li>
-                <li>Fixes memory leaks after closing windows, failed container starts and image&nbsp;builds.</li>
+                <li>Starting or stopping several containers at once no longer shows the wrong&nbsp;state</li>
+                <li>Fixes memory leaks after closing windows, failed container starts and image&nbsp;builds</li>
             </ul>
             <p>Containers, images and volumes from 0.1 aren't carried over, so pull or create them&nbsp;again.</p>
         </section>
@@ -81,9 +94,9 @@
             <p>The first release of Containers, a native macOS app for running Linux containers on Apple&nbsp;silicon.</p>
             <h3>Features</h3>
             <ul>
-                <li>Linux containers run as lightweight virtual machines on your&nbsp;Mac.</li>
-                <li>Pull OCI-compatible images from container registries, build them from a Dockerfile, or load them from a local&nbsp;archive.</li>
-                <li>Written in Swift and designed to get the most out of Apple&nbsp;silicon.</li>
+                <li>Lightweight virtual machines run each Linux container on your&nbsp;Mac</li>
+                <li>Pull OCI-compatible images from container registries, build them from a Dockerfile, or load them from a local&nbsp;archive</li>
+                <li>Written in Swift and designed to get the most out of Apple&nbsp;silicon</li>
             </ul>
         </section>
     </main>
